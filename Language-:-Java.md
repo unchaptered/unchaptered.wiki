@@ -1,6 +1,6 @@
 ### Hello, Java
 
-I just learned Java(jdk 1.8) during in `2022-07` and `2022-04`.
+I just learned Java(jdk 1.8) during in `2021-07` and `2022-04`.
 
 While these time, I tried to learn Java Syntax in jdk 1.8. <br>
 To sum up, I've little experience about these.
