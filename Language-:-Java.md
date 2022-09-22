@@ -9,3 +9,6 @@ To sum up, I've little experience about these.
 
 In fact, I'm not skilled to dev Server using Java.
 Also, I used JSP to dev Server while 2 months that all.
+
+- Java Series (Korean) : https://velog.io/@unchapterd/series/Java
+- Effective Series (Korean) : https://velog.io/@unchapterd/series/Java-Effective-Java
